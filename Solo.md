@@ -1,0 +1,1 @@
+write here about solo perks and why going solo actually works
