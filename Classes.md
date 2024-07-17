@@ -1,0 +1,1 @@
+This page is about class skills and new classes mechanics
