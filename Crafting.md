@@ -1,0 +1,1 @@
+write about crafting items, drop rates, and mechanics
