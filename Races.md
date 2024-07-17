@@ -1,0 +1,1 @@
+here is the page explaining racial skills, bonus abilities, resistances and unique effects
