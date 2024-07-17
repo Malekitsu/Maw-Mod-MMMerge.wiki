@@ -1,0 +1,1 @@
+write here about difficulty settings, bolster system and item quality/strength buff
