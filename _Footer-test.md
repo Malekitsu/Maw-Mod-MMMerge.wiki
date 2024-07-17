@@ -3,7 +3,7 @@
 <head>
 	
 	
-	<title></title>
+	<title>Classes</title>
 	<meta name="generator" content="LibreOffice 7.6.4.1 (Windows)"/>
 	<style type="text/css">
 		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
